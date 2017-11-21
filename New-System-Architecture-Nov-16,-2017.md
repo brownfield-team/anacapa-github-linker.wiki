@@ -2,8 +2,10 @@
 The new architecture of the application will be centered around 3 engines, each providing additional functionality (but functional in its own right)
 
  - anacapa-github-linker - all this engine does is...
-    - provides the concept of a course with the ability to upload a student roster (and be managed by a professor)
-    - allows students to link their github accounts with their student ids on the roster 
+    - supports an admin view that manages instructors
+    - allows instructors to create courses
+    - instructor can upload a roster to a course
+    - a student can login with github & link their github account to a course when they are on its roster
     - this is essentially the role the old course-github-org-tool performed minus its auto-grading components.
  
  - ancapa-turnin - this engine will...
