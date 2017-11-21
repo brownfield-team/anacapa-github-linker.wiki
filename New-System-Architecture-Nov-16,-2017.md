@@ -12,7 +12,8 @@ The new architecture of the application will be centered around 3 engines, each 
     - allow for the creation of assignments 
     - allow students to form 'pairs' or groups for assignments
     - allow students to create a starter code repository
-    - and possibly (TBD with input from professor Conrad) keep track of submissions and grades
+    - allow course staff to review work in progress on assignments (through a view that shows the repos for all assignments for all students in the course, organized either by student, or by assignment)
+    - eventually, provides a way for course staff to enter grades that are based on manual inspection of code.
 
  - anacapa-autograder - this engine will ... 
     - extend anacapa-turnin with hooks to automatically grade assignments when possible and store the grades in grade repositories 
