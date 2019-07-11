@@ -5,3 +5,10 @@ Some notes from AF Hack Day 2019
 ```
 npx create-react-app users
 ```
+
+Put `webpacker` in the Gemfile
+
+
+```
+rails webpacker:install
+```
