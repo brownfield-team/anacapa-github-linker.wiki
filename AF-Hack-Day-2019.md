@@ -13,6 +13,13 @@ Put `webpacker` in the Gemfile
 rails webpacker:install
 ```
 
+
+```
+rails webpacker:install:react
+```
+
+
+
 ```
 npm run build
 ```
