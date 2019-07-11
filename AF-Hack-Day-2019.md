@@ -41,4 +41,4 @@ npm run build
 * Run `. .env.sh` to export the variables **in the terminal you plan on running the backend from**, otherwise the server won't know about those credentials.
   * **Note:** you'll need to export this for every new terminal window you plan on running the backend from.
 * `bundle install` and `bundle exec rails server` to get your now GitHub enabled app up on `localhost:3000`.
-  * **Note:** if you have trouble with the `pg` gem, try `gem uninstall pg` 
+  * **Note:** if you have trouble with the `pg` gem, try `gem uninstall pg` and immediately reinstalling with `gem install pg`.
