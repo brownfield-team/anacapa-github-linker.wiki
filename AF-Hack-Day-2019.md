@@ -12,3 +12,7 @@ Put `webpacker` in the Gemfile
 ```
 rails webpacker:install
 ```
+
+```
+npm run build
+```
