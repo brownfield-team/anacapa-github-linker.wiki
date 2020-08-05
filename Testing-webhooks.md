@@ -16,3 +16,7 @@ Completed 302 Found in 1057ms (ActiveRecord: 4.8ms)
 
 So, one solution *might* be ngrok.  As yet, that's untested, but it's a candidate.  That way you don't have to keep
 deploying on an Heroku instance to test webhook functionality.
+
+The idea with ngrok is that you first create an account at [ngrok.com](https://ngrok.com/) (you can use GitHub as your login).  Then you can register a localhost server "as if" it's on the public internet.
+
+
