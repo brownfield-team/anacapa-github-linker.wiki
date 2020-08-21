@@ -1,12 +1,18 @@
-The basic way to run the test suite locally:
+Run the whole test suite:
 
 ```
 bundle exec rake test
 ```
 
-Running a single test
+Running a single test file (in this case `test/controllers/courses_controller_test.rb`)
 
 ```
-ruby -I test test/path/to/file/my_test.rb -n test_name
+bundle exec rake test TEST=test/controllers/courses_controller_test.rb
+```
+
+Running a single test from a specific file (in this case, the one that starts on line `101` of `test/controllers/courses_controller_test.rb`)
+
+```
+rake test TEST=test/controllers/courses_controller_test.rb:101
 ```
 
