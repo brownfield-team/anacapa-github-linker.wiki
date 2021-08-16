@@ -50,3 +50,16 @@ Referenced by:
 
 anacapa-github-linker_development=# 
 ```
+
+# Finding a specific record
+
+```
+select * from Users where username='pconrad';
+```
+
+# Rails Console
+
+```
+rails c
+```
+
