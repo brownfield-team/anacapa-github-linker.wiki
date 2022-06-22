@@ -28,4 +28,6 @@ To date, we have built features only to support:
 * Formative Assessment "informs" students about their learning progress.  It is primarily for feedback, rather than for "grades".  If it is incorporated into grades at all, it's usually "low stakes", i.e. small percentage of the grade.  Purely formative assessment is not for grading at all, but only for feedback.
 * Summative Assessment is a "summary of what was learned".  It is typically something happens near the end of a unit, and is "high stakes" in terms of the final course grade.  
 
+# Deployment
 
+The production deployment is here: <https://ucsb-cs-github-linker.herokuapp.com/>
