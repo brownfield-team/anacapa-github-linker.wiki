@@ -1,5 +1,7 @@
 # Purpose/Backbground
 
+## Original Purpose: link course roster with organization
+
 The original purpose of the anacapa-github-linker was to solve one problem, and one problem only:
 * Getting the students on a course roster enrolled in a GitHub organization efficiently, reliably, and securely.
 
@@ -10,3 +12,9 @@ At the time, GitHub classroom offered a way to get students into an organization
 * The ability to connect a GitHub username to a specific course roster student.
 
 The capability above remains the core feature of the product, and 80% of the instructors that use the product *only* use these features.
+
+## BP-Pro: Brownfield Dashboard
+
+As part of the NSF grant [Exploring Brownfield Programming Assignments](https://brownfield-team.github.io/) we proposed a "Brownfield Dashboard", or BP-Pro for short.   We have used the anacapa-github-linker as a platform on which to prototype and build features of the BP-Pro tool.  
+
+To date, we have built features only to support research.  We propose to start building features to support instructors and students.
