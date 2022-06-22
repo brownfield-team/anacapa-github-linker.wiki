@@ -31,3 +31,10 @@ To date, we have built features only to support:
 # Deployment
 
 The production deployment is here: <https://ucsb-cs-github-linker.herokuapp.com/>
+
+# Creating a new Course 
+
+Before creating a new course you must:
+* Create a GitHub organization
+* Add the "machine user" as an "owner" of that organization
+
