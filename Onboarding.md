@@ -17,4 +17,15 @@ The capability above remains the core feature of the product, and 80% of the ins
 
 As part of the NSF grant [Exploring Brownfield Programming Assignments](https://brownfield-team.github.io/) we proposed a "Brownfield Dashboard", or BP-Pro for short.   We have used the anacapa-github-linker as a platform on which to prototype and build features of the BP-Pro tool.  
 
-To date, we have built features only to support research.  We propose to start building features to support instructors and students.
+To date, we have built features only to support:
+* a limited number of instructors convenience functions (mainly for creating repos at scale)
+* a limited number of researcher facing functions.
+
+ We propose to start building features to support students, and some additional features for instructors for assessment (formative and summative)
+
+# Formative and Summative Assessment
+
+* Formative Assessment "informs" students about their learning progress.  It is primarily for feedback, rather than for "grades".  If it is incorporated into grades at all, it's usually "low stakes", i.e. small percentage of the grade.  Purely formative assessment is not for grading at all, but only for feedback.
+* Summative Assessment is a "summary of what was learned".  It is typically something happens near the end of a unit, and is "high stakes" in terms of the final course grade.  
+
+
