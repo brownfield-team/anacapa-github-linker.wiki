@@ -28,6 +28,23 @@ To date, we have built features only to support:
 * Formative Assessment "informs" students about their learning progress.  It is primarily for feedback, rather than for "grades".  If it is incorporated into grades at all, it's usually "low stakes", i.e. small percentage of the grade.  Purely formative assessment is not for grading at all, but only for feedback.
 * Summative Assessment is a "summary of what was learned".  It is typically something happens near the end of a unit, and is "high stakes" in terms of the final course grade.  
 
+# Dev Environment
+
+In order to do development for this application, you will need a development environment with the following tools.  
+
+As I've listed each tool, I've included a link to the main web page for that tool.  However, *I don't necessarily recommend following the default installation instructions* for any of those; instead, we have specific advice for each platform (Mac, Windows, Linux, etc.), so hold off on installing until you get to those instructions.
+
+* [`rvm`](http://rvm.io/): Ruby Version Manager.  
+  - This tool helps you maintain version of the Ruby programming language environment for different versions.
+  - This helps in case you need to work on different projects that require different versions of Ruby
+  - It helps with migrating the code basefrom one version of Ruby to another over time,
+* [`node`](https://nodejs.org/en/): Node
+  - The node runtime system is the basis for working with React
+  - While node started as a framework for using JavaScript as a backend programming language, the node ecosystem now also incorporates
+    the ability to manage dependencies for frontend code.
+* [`postgres`](https://www.postgresql.org/): This is SQL-based database management system.   We use Postgres, specifically, (as opposed to, for example, sqlite, MySQL, or others) because Postgres is the
+  default "free tier" database on Heroku; this makes it much easier to work with test and QA deployments.
+
 # Overall Architecture
 
 Originally, this was a pure Ruby on Rails app.   
