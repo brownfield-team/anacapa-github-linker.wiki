@@ -1,1 +1,3 @@
-Welcome to the anacapa-github-linker wiki!
+This is the anacapa-github-linker wiki.
+
+* [Onboarding](Onboarding)
