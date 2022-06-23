@@ -88,7 +88,75 @@ Here is an example of a loop; loops are often expressed in a "functional program
 <% end %>
 ```
 
+## `.jsx` files
 
+
+This section is not intended to be a full JSX tutorial; it's meant to just give you enough information to get started and oriented to the codebase.  For more on JSX, refer to the React Documentation at <https://beta.reactjs.org/learn>.
+
+In this code base, `.jsx` files will be found under the directory path [`app/javascript/components`](https://github.com/brownfield-team/anacapa-github-linker/tree/master/app/javascript/components).
+
+The name comes from the fact that each `.jsx` file typically defines a _component_, i.e. a reusable user interface element.   For example, if we define a component such as `<TeamInfo>`, we can use that component anywhere in the web app that we want to provide information about a team, with the result that all of these have a similar appearance, and we only have to maintain the details in one place in the code.
+
+The JSX syntax is:
+* mostly Javascript (or more technically, the dialect ECMAScript 6)
+* allows elements expressed in an XML/HTML syntax to be treated as objects
+
+As an example, the following is legal JSX.  Because the value is a single XML/HTML element, it is a legal value for an expression in JSX (this would not permitted in pure JavaScript).
+
+```jsx
+const heading = 
+  <h1>
+    This is my heading
+  </h1>;
+```
+
+Typically, you'll find the HTML near the bottom of the file in a section such as the example below.   Note that inside the HTML expressions, we can escape _back_ into JavaScript expressions by using `{ expression }`; the value of `expression` will be inserted into the HTML at that point.
+
+You will sometimes see `{{}}`, and this can be confusing.  What's typically happening here is that the outer `{}` are the escape into JavaScript, and the inner `{}` represent an object.  Note that when you see `{{}}`, if you look inside, you'll see key value pairs separated by commas such as: `{{key1: "value1", key2: "value2}}`
+
+Also notice that tags that come from pure HTML are in lowercase (e.g. `<div>`) while tags that represent _other React components_ are in upper case, e.g. `<Panel>`, `<DropdownButton>`.   Those components can either be third-party components that are imported from various modules, or that can be components that are defined in other files in the codebase.
+
+```
+   return (
+            <div>
+                {this.renderError()}
+                <Panel>
+                    <Panel.Heading>
+                            <Panel.Title>{this.state.teamName}
+                                <div style={{ display: "flex", alignItems: "center", justifyContent: "flex-end", padding: "0px", margin: "0px" }}>
+                                    Select Team: <ButtonToolbar>
+                                        <DropdownButton title={this.state.teamName} id="dropdown-size-medium">
+                                            {teams.map((object, index) => {
+                                                return(<MenuItem key={object["name"]} onClick={() => this.onButtonClick(object)}>{object["name"]}</MenuItem>);
+                                            })}
+                                        </DropdownButton>
+                                    </ButtonToolbar>
+                                </div>
+                            </Panel.Title>
+                    </Panel.Heading>
+                    <Panel.Body>
+                        <CourseOrgTeam
+                            org_team_id={org_team_id}
+                            course_id={this.props.course_id.toString()}
+                        />
+                    </Panel.Body>
+                </Panel>
+            </div>
+        );
+```
+
+## JSX class style vs. functional style (hooks)
+
+To make things even more confusing: there are two generations of React code:
+
+* an older object-oriented class-based style
+* a newer functional style (based on a concept called _hooks_).
+
+Much of the earliest React code in our codebase uses the older object-oriented style.  However, we are slowly migrating to the new functional style.
+
+It should be noted it's fine to mix the two styles in the case _codebase_, but _not in the same component_.  
+
+That is, within each component, you should stick 100\% to the class-based style, or 100\% to the functional/hooks based style.
 
 # The Ruby ecosystem: ruby Gems, `Gemfile`, `Gemfile.lock` and `bundler`
 
