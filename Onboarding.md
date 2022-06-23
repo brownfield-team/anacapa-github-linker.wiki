@@ -45,7 +45,50 @@ In the next section, we'll describe how you can investigate his for a given page
 
 # Does this page come from an `.erb` or a `.jsx`?
 
-TODO 
+First lets look at the difference:
+
+## Intro to Embedded Ruby: `.erb` files
+
+In a "classic" pure Ruby on Rails app (i.e. one that doesn't use a separate frontend framework such as React, Angular, etc.), the frontend is provided by `.erb` files found under the directory [`app/views`](https://github.com/brownfield-team/anacapa-github-linker/tree/master/app/views).
+
+Here are some examples of the syntax you'll find in an `.erb` file.  Notice a few things:
+* The default language of the file is HTML
+* You can escape into a ruby expression with the syntax `<%= expression %>`; this will evaluate the ruby expression, and put the result in the rendered page.  In this case `@course` is an instance variable for a course object, and `.name` is a field (data member) in that object.
+
+```erb
+<p>
+  <strong>Name:</strong>
+  <%= @course.name %>
+</p>
+```
+
+You can also find ruby executable code inside ` <% code %>` tags, typically for conditionals (if/else) or loops.   
+
+Here is an example of a conditional.
+
+```erb
+   <% if !student.username.nil? and !student.username.empty? %>
+     <td><a href="https://github.com/<%= student.username %>"><%= student.username %></td>
+   <% else %>
+     <td></td>
+   <% end %>
+```
+
+Here is an example of a loop; loops are often expressed in a "functional programming" style in Ruby.  The first line also shows how to put a comment in Embedded ruby syntax, with `<%# comment %>`.   In this case, the variable `flash` is a list of messages, each of which has a method or field called `name` and `msg`.  The `|name, msg|` syntax pulls those members from each instance of the objects in the list `flash`, and makes them available to the body of the loop.   For each member of the array, we get a `<div>` element containing a `<button>` element, and then the respective flash message as content.
+
+```erb
+<%# Rails flash messages styled for Bootstrap 3.0 %>
+<% flash.each do |name, msg| %>
+  <% if msg.is_a?(String) %>
+    <div class="alert alert-dismissible alert-<%= name.to_s == 'notice' ? 'success' : 'danger' %>">
+      <button type="button" class="close" data-dismiss="alert" aria-hidden="true">&times;</button>
+      <%= content_tag :div, sanitize(msg), :id => "flash_#{name}" %>
+    </div>
+  <% end %>
+<% end %>
+```
+
+
 
 # The Ruby ecosystem: ruby Gems, `Gemfile`, `Gemfile.lock` and `bundler`
 
