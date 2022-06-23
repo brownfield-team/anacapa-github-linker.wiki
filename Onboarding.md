@@ -28,6 +28,20 @@ To date, we have built features only to support:
 * Formative Assessment "informs" students about their learning progress.  It is primarily for feedback, rather than for "grades".  If it is incorporated into grades at all, it's usually "low stakes", i.e. small percentage of the grade.  Purely formative assessment is not for grading at all, but only for feedback.
 * Summative Assessment is a "summary of what was learned".  It is typically something happens near the end of a unit, and is "high stakes" in terms of the final course grade.  
 
+# OAuth Setup
+
+OAuth is a protocol that allows an application to delegate authentication (verifying the identify of a user via username/password) to another organization.  Websites that provide an option to "login via Google", "login via Facebook", etc. on a website, are using OAuth.
+
+In our case, we use OAuth to implement "login via GitHub".
+
+This requires us to get a "client id" and "client secret" from GitHub.  That is done via in GitHub via "Settings => Developer Settings => OAuth App".   The information you need to provide includes the "callback url", which for a localhost deployment is:
+
+```
+http://localhost:3000/users/auth/github/callback
+```
+
+For Heroku deployments, you would substitute `https://my-app-name.herokuapp.com` in place of `http://localhost:3000`, keeping the `/users/auth/github/callback` part.
+
 # Deployment
 
 The production deployment is here: <https://ucsb-cs-github-linker.herokuapp.com/>
