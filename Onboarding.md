@@ -28,6 +28,45 @@ To date, we have built features only to support:
 * Formative Assessment "informs" students about their learning progress.  It is primarily for feedback, rather than for "grades".  If it is incorporated into grades at all, it's usually "low stakes", i.e. small percentage of the grade.  Purely formative assessment is not for grading at all, but only for feedback.
 * Summative Assessment is a "summary of what was learned".  It is typically something happens near the end of a unit, and is "high stakes" in terms of the final course grade.  
 
+# Overall Architecture
+
+Originally, this was a pure Ruby on Rails app.   
+
+At a later stage, we began converting it, slowly, to use React for certain portions of the user interface, using the ['React on Rails'](https://github.com/shakacode/react_on_rails) gem (in Ruby, a _gem_ is a software module that can be used as a _dependency_, i.e. a third-party software package incorporated into the build.)
+
+For any given page in the app, before you can make changes to it, you need to determine how the page is rendered:
+
+* Old style _Embedded Ruby_ template files, i.e. an `.erb` file.
+* A React component i.e. a `.jsx` file.
+
+There may also be cases where there is hybrid of the two.
+
+In the next section, we'll describe how you can investigate his for a given page, so you know where to start modifying code.
+
+# Does this page come from an `.erb` or a `.jsx`?
+
+TODO 
+
+# The Ruby ecosystem: ruby Gems, `Gemfile`, `Gemfile.lock` and `bundler`
+
+TODO
+
+# The Node ecosystem: node modules, `yarn`, `package.json` and `package-lock.json`
+
+TODO
+
+# Database setup 
+
+TODO
+
+# The `rails s` and `rails c` commands
+
+TODO
+
+# Database migrations
+
+TODO
+
 # OAuth Setup
 
 OAuth is a protocol that allows an application to delegate authentication (verifying the identify of a user via username/password) to another organization.  Websites that provide an option to "login via Google", "login via Facebook", etc. on a website, are using OAuth.
