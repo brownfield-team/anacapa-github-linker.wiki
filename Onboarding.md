@@ -37,11 +37,17 @@ As I've listed each tool, I've included a link to the main web page for that too
 * [`rvm`](http://rvm.io/): Ruby Version Manager.  
   - This tool helps you maintain version of the Ruby programming language environment for different versions.
   - This helps in case you need to work on different projects that require different versions of Ruby
-  - It helps with migrating the code basefrom one version of Ruby to another over time,
+  - It helps with migrating the code basefrom one version of Ruby to another over time
+* [`bundler`](https://bundler.io/) The bundler is a piece of software that helps to manage Ruby gems, which are the dependencies of a Ruby project.  
+  - `bundler` is itself a gem, so once you've established a working ruby environment via `rvm`, you will use the `gem` command to install bundler, like this:
+    ```
+    gem install bundler
+    ```
 * [`node`](https://nodejs.org/en/): Node
   - The node runtime system is the basis for working with React
   - While node started as a framework for using JavaScript as a backend programming language, the node ecosystem now also incorporates
     the ability to manage dependencies for frontend code.
+* [`yarn`](https://yarnpkg.com/) is a package/build manager for node; it is an alternative to the default `npm` which is installed along with `node.  It needs to be installed separately.
 * [`postgres`](https://www.postgresql.org/): This is SQL-based database management system.   We use Postgres, specifically, (as opposed to, for example, sqlite, MySQL, or others) because Postgres is the
   default "free tier" database on Heroku; this makes it much easier to work with test and QA deployments.
 
