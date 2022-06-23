@@ -42,6 +42,37 @@ http://localhost:3000/users/auth/github/callback
 
 For Heroku deployments, you would substitute `https://my-app-name.herokuapp.com` in place of `http://localhost:3000`, keeping the `/users/auth/github/callback` part.
 
+What you get back is a client id and client secret.  Those are then placed into a file called `.env`.  The format of that file is shown in the repo in a file called [`dotenv.example`](https://github.com/brownfield-team/anacapa-github-linker/blob/master/dotenv.example).  The intention is that you copy `dotenv.example` to `.env` and then edit the `.env` file.   *Never commit a .env file to github* and be sure to protect the client secret from being exposed to the public.
+
+Here is the part of the .env file where the client id and client secret go.  The name `OMNIAUTH` comes from the ruby gem (i.e. the software package) that is used to implement OAuth in our application.
+
+```
+OMNIAUTH_PROVIDER_KEY=<your omniauth provider key>
+OMNIAUTH_PROVIDER_SECRET=<your omniauth provider secret>
+```
+
+# Machine User and Personal Access Token
+
+The web app takes certain actions on behalf of the user; you can think of it as a kind of GitHub "bot" that, for example, can invite users to an organization,  create repos, create teams, etc.   The GitHub "user" that does all of these things on behalf of the user is called the "machine user".   
+
+To bring up an instance on localhost, you need to provide a GitHub username and a "personal access token" created by that GitHub user.  Please note that a personal access token, in the hands of a knowledgeable adversary, _can be used just like a password to do things on GitHub in your name_.  _So take care to protect the personal access token_; treat it with the same care that you would your GitHub password.  
+
+You may wonder why we don't just use a password; some key differences from a GitHub password: 
+* It's hard to remember if you just glance at it
+* It typically is configured with an automatic expiration date
+* You don't have to keep it in sync with the password you use as a human; you can invalidate it at any time without changing your human password, and if you change your human password, it doesn't invalidate the personal access token(s).
+* It can be limited in scope; rather than allowing access to _all_ GitHub functions, you can limit it to certain ones.
+
+The machine user name and personal access token are put into the .env file in this section:
+
+```
+# Provide a github user, and an access token for that github user
+# The scopes should be admin:org,admin:org_hook,repo
+
+MACHINE_USER_NAME=<your machine user's name>
+MACHINE_USER_KEY=<your machine user's key>
+```
+
 # Deployment
 
 The production deployment is here: <https://ucsb-cs-github-linker.herokuapp.com/>
