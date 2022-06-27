@@ -37,3 +37,7 @@ And installing postgress:
 ```
 sudo apt-get install PostgreSQL
 ```
+To start postgress, use: 
+```
+pg_ctlcluster 12 main start
+```
