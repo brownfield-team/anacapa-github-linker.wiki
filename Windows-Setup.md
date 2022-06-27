@@ -15,7 +15,7 @@ source /home/hutkoffb/.rvm/scripts/rvm
 ```
 Then, find the directory where the source repository has been cloned. cd into the directory. You should see a message like this:
 ```
-rvm install "ruby-2.6.6
+rvm install ruby-2.7.3
 ```
 Next, use: 
 ```
