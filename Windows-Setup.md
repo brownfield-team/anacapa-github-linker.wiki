@@ -17,3 +17,11 @@ Then, find the directory where the source repository has been cloned. cd into th
 ```
 rvm install "ruby-2.6.6
 ```
+Next, use: 
+```
+gem install bundler
+```
+Followed by: 
+``` 
+sudo apt install nodejs
+```
