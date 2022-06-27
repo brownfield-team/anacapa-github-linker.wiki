@@ -43,3 +43,7 @@ To start postgress, use:
 ```
 pg_ctlcluster 12 main start
 ```
+Finally:
+```
+yarn install
+```
