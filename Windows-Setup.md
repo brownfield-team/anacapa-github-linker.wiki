@@ -29,7 +29,11 @@ Next, install yarn:
 ```
 curl -o- -L https://yarnpkg.com/install.sh | bash
 ```
-Followed by:
+Followed by installing rails:
 ```
 bundle install
+```
+And installing postgress:
+```
+sudo apt-get install PostgreSQL
 ```
