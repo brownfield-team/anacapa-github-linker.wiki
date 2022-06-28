@@ -47,3 +47,7 @@ Finally:
 ```
 yarn install
 ```
+Temporary Link Drop, left off here debugging postgress issues:
+```
+https://stackoverflow.com/questions/55038942/fatal-password-authentication-failed-for-user-postgres-postgresql-11-with-pg
+```
