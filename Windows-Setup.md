@@ -67,29 +67,86 @@ It may vary from system to system.  Here are a few examples:
 * Example 1: `pg_ctlcluster 12 main start`
 * Example 2: `usr/lib/postgresql/10/bin/pg_ctl -D /var/lib/postgresql/10/main -l logfile start`
 
-Copy this command and save it somewhere, but don't type it in yet.  We may need to do a few other things first.
+Copy this command and save it somewhere, but don't type it in yet.  We may need to do a few other things first.  (And truth be told, we may not need this command at all.)
+
+Try this:
+
 
 ```
 sudo service postgresql start
-sudo su - postgres
 ```
 
-Then, type the following command, substituting your linux username in place of `YOURUSERNAME`
+Then, try:
 
 ```
-createuser --superuser YOURUSERNAME
+psql -d postgres
 ```
 
-Then, try the command to start the database server.
+This should give you a postgres prompt, something like this:
+
+```
+psql (14.3, server 12.3)
+Type "help" for help.
+
+postgres=# 
+```
+
+At the prompt, we are going to disable the password for the `postgres` user:
+
+```
+postgres=# alter role postgres password null;
+```
+
+Next, we need to locate the configuration file for postgres security.  To do that, we can type:
+
+```
+SHOW hba_file;
+```
+
+This will give you a file name, which you will need to edit as the root user.  So, for example, if the filename given is `/Users/pconrad/Library/Application Support/Postgres/var-12/pg_hba.conf`
+
+```
+sudo bash
+vim /Users/pconrad/Library/Application Support/Postgres/var-12/pg_hba.conf
+```
+
+In this file, find this line (likely the first uncommented line):
+
+```
+local   all   postgres   peer
+```
+
+And change `peer` to `trust`:
+
+```
+local   all   postgres   trust
+```
+
+Then, we restart postgres:
+
+```
+sudo service postgresql stop
+sudo service postgresql start
+```
+
+Then, see whether we can login using the `postgres` user with no password on localhost:
+
+
+```
+psql -U postgres -w
+```
+
+If that gives you an error, then it's likely that the rails app isn't going to be able to connect to the database.
+
+But if it works, then you can just use `\q` to exit postgres, and then you can try the next few steps.
+
 
 
 Finally:
-```
-yarn install
-```
-Temporary Link Drop, left off here debugging postgres issues:
-```
-https://stackoverflow.com/questions/55038942/fatal-password-authentication-failed-for-user-postgres-postgresql-11-with-pg
 
 ```
-![image](https://user-images.githubusercontent.com/55995655/176059413-27605851-facb-4371-be81-ccea35af649b.png)
+yarn install
+bundle install
+bundle exec rake db:migrate
+rails s
+```
