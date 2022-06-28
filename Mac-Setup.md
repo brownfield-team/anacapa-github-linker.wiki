@@ -56,8 +56,6 @@ curl -o- -L https://yarnpkg.com/install.sh | bash
 ```
 Followed by installing rails:
 ```
-sudo apt-get install libpq-dev
-gem install pg -v '1.2.3' --source 'https://rubygems.org/'
 bundle install
 ```
 And installing postgres:
