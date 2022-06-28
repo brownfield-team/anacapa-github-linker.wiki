@@ -67,13 +67,20 @@ It may vary from system to system.  Here are a few examples:
 * Example 1: `pg_ctlcluster 12 main start`
 * Example 2: `usr/lib/postgresql/10/bin/pg_ctl -D /var/lib/postgresql/10/main -l logfile start`
 
-Note that you may have to do a few extra steps to get this command to work.   You may need to:
+Copy this command and save it somewhere, but don't type it in yet.  We may need to do a few other things first.
 
-* Run it using `sudo`
-* Create the `postgres` user first.
+```
+sudo service postgresql start
+sudo su - postgres
+```
 
-To create the `postgres` user, do this:
+Then, type the following command, substituting your linux username in place of `YOURUSERNAME`
 
+```
+createuser --superuser YOURUSERNAME
+```
+
+Then, try the command to start the database server.
 
 
 Finally:
