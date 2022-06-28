@@ -84,3 +84,9 @@ rails s
 
 This should give you a webpage on <http://localhost:3000> with a login button, but the _login button will not work yet_. The
 next step is to configure OAuth.
+
+# Configuring OAuth and Machine User
+
+To start `cp dotenv.example .env`
+
+Then bring up .env in text editor
