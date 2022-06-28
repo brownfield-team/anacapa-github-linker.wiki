@@ -20,7 +20,7 @@ Then:
   and cd into the directory. 
 * Otherwise, use `cd` to your home directory for WSL and then do: 
   ```
-  git@github.com:brownfield-team/anacapa-github-linker.git
+  git clone git@github.com:brownfield-team/anacapa-github-linker.git
   ```
   Then `cd anacapa-github-linker`
 
