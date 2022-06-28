@@ -54,8 +54,12 @@ Next, install yarn:
 ```
 curl -o- -L https://yarnpkg.com/install.sh | bash
 ```
+
 Followed by installing rails:
+
 ```
+brew install libpq
+
 bundle install
 ```
 And installing postgres:
