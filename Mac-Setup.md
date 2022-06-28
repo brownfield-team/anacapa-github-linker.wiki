@@ -17,14 +17,11 @@ command curl -sSL https://rvm.io/pkuczynski.asc | gpg --import -
 \curl -sSL https://get.rvm.io | bash -s stable
 source ~/.rvm/scripts/rvm
 ```
-****
-Below this line not yet edited
-****
 
 Then:
 * If you've already cloned the directory with the repo, find the directory where the source repository has been cloned, 
   and cd into the directory. 
-* Otherwise, use `cd` to your home directory for WSL and then do: 
+* Otherwise, use `cd` to your some appropriate directory and then do: 
   ```
   git clone git@github.com:brownfield-team/anacapa-github-linker.git
   ```
@@ -38,6 +35,11 @@ You should see a message like this:
 ```
 rvm install ruby-2.7.3
 ```
+****
+Below this line not yet edited
+****
+
+
 Next, use: 
 ```
 gem install bundler
