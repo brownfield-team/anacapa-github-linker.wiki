@@ -54,10 +54,28 @@ And installing postgress:
 ```
 sudo apt-get install postgresql
 ```
-To start postgres, use: 
+
+It it is successful, you should see a line of output like this:
+
 ```
-pg_ctlcluster 12 main start
+Success! You can now start the database server using:
+   [there will be some command here]
 ```
+
+It may vary from system to system.  Here are a few examples:
+
+* Example 1: `pg_ctlcluster 12 main start`
+* Example 2: `usr/lib/postgresql/10/bin/pg_ctl -D /var/lib/postgresql/10/main -l logfile start`
+
+Note that you may have to do a few extra steps to get this command to work.   You may need to:
+
+* Run it using `sudo`
+* Create the `postgres` user first.
+
+To create the `postgres` user, do this:
+
+
+
 Finally:
 ```
 yarn install
