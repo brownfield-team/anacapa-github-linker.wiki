@@ -11,7 +11,7 @@ Next Command:
 ```
 command curl -sSL https://rvm.io/pkuczynski.asc | gpg --import -
 \curl -sSL https://get.rvm.io | bash -s stable
-source /home/hutkoffb/.rvm/scripts/rvm
+source ~/.rvm/scripts/rvm
 ```
 Then, find the directory where the source repository has been cloned. cd into the directory. You should see a message like this:
 ```
