@@ -94,8 +94,10 @@ postgres=#
 At the prompt, we are going to disable the password for the `postgres` user:
 
 ```
-postgres=# alter role postgres password null;
+postgres=# \password postgres
 ```
+
+Then, it will prompt you to enter a new password.  Choose the password `postgres` (literally, `postgres` as both username and password).
 
 Next, we need to locate the configuration file for postgres security.  To do that, we can type:
 
@@ -116,30 +118,30 @@ In this file, find this line (likely the first uncommented line):
 local   all   postgres   peer
 ```
 
-And change `peer` to `trust`:
+And change `peer` to `md5`:
 
 ```
-local   all   postgres   trust
+local   all   postgres   md5
 ```
 
 Then, we restart postgres:
 
 ```
-sudo service postgresql stop
-sudo service postgresql start
+sudo service postgresql restart
 ```
 
 Then, see whether we can login using the `postgres` user with no password on localhost:
 
 
 ```
-psql -U postgres -w
+psql -U postgres -W
 ```
+
+What should happen here is that if you use `postgres` as the password, it works, and if you use anything else, it should not. If that happens, then you probably have things configured correctly, and you can move to the next step.
 
 If that gives you an error, then it's likely that the rails app isn't going to be able to connect to the database.
 
 But if it works, then you can just use `\q` to exit postgres, and then you can try the next few steps.
-
 
 
 Finally:
