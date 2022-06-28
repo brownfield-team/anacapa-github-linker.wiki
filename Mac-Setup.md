@@ -74,6 +74,7 @@ If any database problems consult <https://www.digitalocean.com/community/tutoria
 Finally:
 
 ```
+rvm use 2.7.3
 yarn install
 bundle install
 bundle exec rake db:create
