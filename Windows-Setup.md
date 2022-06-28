@@ -52,9 +52,9 @@ bundle install
 ```
 And installing postgress:
 ```
-sudo apt-get install PostgreSQL
+sudo apt-get install postgresql
 ```
-To start postgress, use: 
+To start postgres, use: 
 ```
 pg_ctlcluster 12 main start
 ```
@@ -62,7 +62,7 @@ Finally:
 ```
 yarn install
 ```
-Temporary Link Drop, left off here debugging postgress issues:
+Temporary Link Drop, left off here debugging postgres issues:
 ```
 https://stackoverflow.com/questions/55038942/fatal-password-authentication-failed-for-user-postgres-postgresql-11-with-pg
 
