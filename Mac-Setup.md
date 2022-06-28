@@ -42,11 +42,6 @@ but instead do
 rvm install ruby-2.7.3
 ```
 
-****
-Below this line not yet edited
-****
-
-
 Next, use: 
 ```
 gem install bundler
