@@ -13,7 +13,22 @@ command curl -sSL https://rvm.io/pkuczynski.asc | gpg --import -
 \curl -sSL https://get.rvm.io | bash -s stable
 source ~/.rvm/scripts/rvm
 ```
-Then, find the directory where the source repository has been cloned. cd into the directory. You should see a message like this:
+
+
+Then:
+* If you've already cloned the directory with the repo, find the directory where the source repository has been cloned, 
+  and cd into the directory. 
+* Otherwise, use `cd` to your home directory for WSL and then do: 
+  ```
+  git@github.com:brownfield-team/anacapa-github-linker.git
+  ```
+  Then `cd anacapa-github-linker`
+
+
+
+You should see a message like this:
+
+
 ```
 rvm install ruby-2.7.3
 ```
