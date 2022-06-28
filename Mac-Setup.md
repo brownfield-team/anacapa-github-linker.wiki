@@ -68,6 +68,8 @@ And installing postgres:
 
 To install postgres visit <https://postgresapp.com/>
 
+If any database problems consult <https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-ruby-on-rails-application-on-macos>
+
 
 Finally:
 
