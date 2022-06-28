@@ -60,6 +60,8 @@ Followed by installing rails:
 ```
 brew install libpq
 
+gem install pg -- --with-pg-config=/usr/local/opt/libpq/bin/pg_config
+
 bundle install
 ```
 And installing postgres:
