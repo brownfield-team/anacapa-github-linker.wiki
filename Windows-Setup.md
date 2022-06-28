@@ -149,6 +149,10 @@ Finally:
 ```
 yarn install
 bundle install
+bundle exec rake db:create
 bundle exec rake db:migrate
 rails s
 ```
+
+This should give you a webpage on <http://localhost:3000> with a login button, but the _login button will not work yet_. The
+next step is to configure OAuth.
