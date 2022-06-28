@@ -33,8 +33,15 @@ You should see a message like this:
 
 
 ```
+rvm install ruby-2.6.6
+```
+
+but instead do 
+
+```
 rvm install ruby-2.7.3
 ```
+
 ****
 Below this line not yet edited
 ****
