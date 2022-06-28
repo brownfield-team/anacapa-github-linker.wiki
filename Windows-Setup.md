@@ -50,6 +50,6 @@ yarn install
 Temporary Link Drop, left off here debugging postgress issues:
 ```
 https://stackoverflow.com/questions/55038942/fatal-password-authentication-failed-for-user-postgres-postgresql-11-with-pg
-![image](https://user-images.githubusercontent.com/55995655/176059413-27605851-facb-4371-be81-ccea35af649b.png)
 
 ```
+![image](https://user-images.githubusercontent.com/55995655/176059413-27605851-facb-4371-be81-ccea35af649b.png)
