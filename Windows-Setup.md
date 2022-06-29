@@ -1,3 +1,9 @@
+# Configure Git
+To configure git for Unix style line endings, do this:
+```
+git config --global core.autocrlf true
+```
+
 # Installing RVM
 
 
