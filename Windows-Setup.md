@@ -2,8 +2,8 @@
 To configure git for Unix style line endings, do this:
 ```
 git config --global core.autocrlf true
-git config --global user.email "email"
-git config --global user.name "name"
+git config --global user.email "you@example.com"
+git config --global user.name "Your name"
 ```
 
 
