@@ -1,3 +1,8 @@
+#Install Heroku CLI
+```
+curl https://cli-assets.heroku.com/install-ubuntu.sh | sh
+```
+
 # Configure Git
 To configure git for Unix style line endings, do this:
 ```
