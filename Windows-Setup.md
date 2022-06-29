@@ -2,7 +2,10 @@
 To configure git for Unix style line endings, do this:
 ```
 git config --global core.autocrlf true
+git config --global user.email "email"
+git config --global user.name "name"
 ```
+
 
 # Installing RVM
 
