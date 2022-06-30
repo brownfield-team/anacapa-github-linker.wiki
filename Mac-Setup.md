@@ -6,7 +6,7 @@ Go to <https://brew.sh/> and follow instructions
 
 Start by doing `brew update`
 
-Then do `brew install gnupg shared-mime-info`
+Then do `brew install gnupg shared-mime-info libpq`
 
 ```
 gpg --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
@@ -58,7 +58,6 @@ curl -o- -L https://yarnpkg.com/install.sh | bash
 Followed by installing rails:
 
 ```
-brew install libpq
 
 gem install pg -- --with-pg-config=/usr/local/opt/libpq/bin/pg_config
 
