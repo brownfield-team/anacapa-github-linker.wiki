@@ -58,8 +58,7 @@ curl -o- -L https://yarnpkg.com/install.sh | bash
 Followed by installing rails:
 
 ```
-
-gem install pg -- --with-pg-config=/usr/local/opt/libpq/bin/pg_config
+gem install pg -v '1.2.3' --source 'https://rubygems.org/' -- --with-pg-config=/usr/local/opt/libpq/bin/pg_config
 
 bundle install
 ```
