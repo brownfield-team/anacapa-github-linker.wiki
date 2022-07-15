@@ -27,6 +27,7 @@ Rails side:
 * Add some way to compute test coverage for rails code
 * Add tests for API for the backend that supports the React code
 * Add Rspec support side by side with minitest
+  * This [article](https://stackoverflow.com/questions/21270755/rails-4-using-minitest-and-rspec) may help
 * Migrate tests from minitest to rspec
 
 React side
