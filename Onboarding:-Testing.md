@@ -19,3 +19,15 @@ End to End testing:
 
 * We have a minimal start at doing full end-to-end black box testing via Playwright, but it's only a proof-of-concept; it hasn't yet been integrated into our practices.
 
+# Work to be done
+
+Rails side:
+
+* Migrate tests using fixtures to use factory bot instead
+* Add some way to compute test coverage for rails code
+* Add tests for API for the backend that supports the React code
+* Add Rspec support side by side with minitest
+* Migrate tests from minitest to rspec
+
+React side
+* Add tests for uncovered components (but first make sure the component is really being used or needed.)
