@@ -31,3 +31,6 @@ Rails side:
 
 React side
 * Add tests for uncovered components (but first make sure the component is really being used or needed.)
+
+End-to-end (Black Box) testing:
+* Add more meaningful tests that use playwright.  This will likely involve dealing with a number of challenges, including, but not limited to, handling authentication, and database issues.
