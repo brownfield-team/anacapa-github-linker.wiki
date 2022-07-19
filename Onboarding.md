@@ -256,3 +256,8 @@ Before creating a new course you must:
 * Create a GitHub organization
 * Add the "machine user" as an "owner" of that organization
 
+# Rails console
+
+On localhost to bring up the rails console enter `rails c`
+
+For a heroku app use: `heroku run rails c --app brownfield-dashboard-qa`
