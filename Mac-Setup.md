@@ -59,7 +59,14 @@ Followed by installing rails:
 
 ```
 gem install pg -v '1.2.3' --source 'https://rubygems.org/' -- --with-pg-config=/usr/local/opt/libpq/bin/pg_config
+```
+If the gem install pg command fails, try this 
+```
+brew install postgresql 
+gem install pg -v '1.2.3' --source 'https://rubygems.org/'
+```
 
+```
 bundle install
 ```
 And installing postgres:
