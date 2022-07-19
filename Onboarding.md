@@ -261,3 +261,22 @@ Before creating a new course you must:
 On localhost to bring up the rails console enter `rails c`
 
 For a heroku app use: `heroku run rails c --app brownfield-dashboard-qa`
+
+Some examples of using the rails console:
+
+```ruby 
+# assign c to be the course object for the course with the name : KelvinZhang123TestOrg
+
+c=Course.where(name:"KelvinZhang123TestOrg").first
+
+# assign var pconrad to be the user with username pconrad
+
+pconrad=User.where(username:"pconrad").first
+
+# assign pconrad as an instructor of course c 
+
+pconrad.add_role :instructor, c
+
+
+
+```
