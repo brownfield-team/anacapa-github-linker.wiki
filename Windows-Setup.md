@@ -96,6 +96,11 @@ Then, try:
 psql -d postgres
 ```
 
+If this throws the error `psql: error: FATAL:  role "username" does not exist`, try:
+```
+sudo -u postgres psql
+```
+
 This should give you a postgres prompt, something like this:
 
 ```
