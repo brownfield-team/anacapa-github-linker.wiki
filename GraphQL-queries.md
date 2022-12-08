@@ -64,3 +64,80 @@ fragment issueCommentEventFields on Comment {
         }
 
 ```
+
+# Getting Comments for PRs
+
+```graphql
+{
+  repository(name: "f22-5pm-courses", owner: "ucsb-cs156-f22") {
+    pullRequests(first: 50) {
+      pageInfo {
+        startCursor
+        hasNextPage
+        endCursor
+      }
+      nodes {
+        projectCards(first: 50) {
+          totalCount
+          nodes {
+            column {
+              name
+              project {
+                name
+                url
+                number
+              }
+            }
+          }
+        }
+        comments(first: 50) {
+          edges {
+            node {
+              body
+              bodyText
+              author {
+              	login
+              }
+						  createdAt
+              lastEditedAt
+            }
+          }
+        }
+        assignees(first: 50) {
+          pageInfo {
+            startCursor
+            hasNextPage
+            endCursor
+          }
+          totalCount
+          nodes {
+            id
+            login
+            name
+          }
+        }
+        id
+        closed
+        closedAt
+        createdAt
+        mergedAt
+        merged
+        url
+        number
+        title
+        body
+        author {
+          login
+        }
+        databaseId
+        milestone {
+          id
+        }
+        state
+        changedFiles
+        reviewDecision
+      }
+    }
+  }
+}
+```
